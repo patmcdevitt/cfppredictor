@@ -1,0 +1,15 @@
+.pred { max-width: 640px; margin: 0 auto; padding: 16px; font-family: system-ui, sans-serif; }
+.pred .muted { color: #6b7280; font-size: 14px; }
+.pred .list { list-style: none; padding: 0; margin: 12px 0; }
+.pred .row { display: flex; align-items: center; gap: 8px; padding: 8px 4px; border-bottom: 1px solid #e5e7eb; width: 100%; background: none; border-left: 0; border-right: 0; border-top: 0; text-align: left; font-size: 15px; }
+.pred .row b { width: 24px; text-align: right; }
+.pred .grow { flex: 1; }
+.pred button { cursor: pointer; padding: 6px 10px; border-radius: 8px; border: 1px solid #d1d5db; background: #fff; }
+.pred .primary { background: #111827; color: #fff; border-color: #111827; padding: 12px 16px; width: 100%; margin-top: 12px; font-size: 16px; }
+.pred input, .pred select { padding: 10px; border-radius: 8px; border: 1px solid #d1d5db; font-size: 16px; width: 100%; box-sizing: border-box; }
+.pred .tabs { display: flex; gap: 8px; margin: 12px 0; }
+.pred .tabs button.on { background: #111827; color: #fff; }
+.pred .game { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-bottom: 8px; }
+.pred .pick.on { background: #dcfce7; border-color: #16a34a; }
+.pred .board { width: 100%; border-collapse: collapse; font-size: 14px; }
+.pred .board th, .pred .board td { padding: 8px 6px; border-bottom: 1px solid #e5e7eb; text-align: left; }
